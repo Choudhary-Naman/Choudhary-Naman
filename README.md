@@ -5,7 +5,7 @@
 - B.Tech Computer Science and Engineering undergraduate at VIT Chennai (first year)
 - Interested in software engineering, AI/ML, open source and problem-solving
 - Currently learning: C++ fundamentals and more advanced DSA
-- Goal: Become a strong software developer, contribute to open source, take part in GSoC and land meaningful SWE / AI internships
+- Goal: Become a strong software developer, contribute to open source, land meaningful SWE / AI internships
 
 ### 🛠️ Tech & Tools
 
