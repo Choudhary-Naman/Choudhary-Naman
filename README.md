@@ -1,53 +1,47 @@
 <p align="center"><img src="./header.svg" width="100%" alt="Hey there! I'm Naman Choudhary, CS student at VIT Chennai" /></p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/naman-choudhary-03b64b211/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:choudharynaman.9024@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://leetcode.com/u/DECODEATER/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+</p>
+
 ### 🎓 About Me
 
-- B.Tech Computer Science and Engineering undergraduate at VIT Chennai (first year)
-- Interested in software engineering, AI/ML, open source and problem-solving
-- Currently learning: C++ fundamentals and more advanced DSA
-- Goal: Become a strong software developer, contribute to open source, land meaningful SWE / AI internships
+I am a first-year B.Tech Computer Science and Engineering student at VIT Chennai, interested in software engineering, AI/ML and open source. I learn by building practical applications, from healthcare web tools to scientific visualizations and sensor-based prototypes.
+
+- **Currently learning:** C++ fundamentals and more advanced DSA
+- **Goal:** Become a strong software developer, contribute to open source and land meaningful SWE / AI internships
 
 ### 🛠️ Tech & Tools
 
-<!-- To add a badge, copy a line and change the label and logo name (see simpleicons.org) -->
 <p>
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++ (learning)" />
   <img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC" alt="C (foundational)" />
-  <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=663399" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-161b22?style=flat-square" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/ESP32-161b22?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Wokwi-161b22?style=flat-square" alt="Wokwi" />
   <img src="https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Rainmeter-161b22?style=flat-square&logo=rainmeter&logoColor=19519B" alt="Rainmeter" />
 </p>
 
 **Level:** Python fundamentals · learning C++ · foundational C · web development exposure
 
 ### 🧩 What I Work With
 
-- **Python:** scripting, file handling, regex, exception handling, sets and dictionaries
-- **DSA:** arrays, strings, binary search, sliding window and basic data structures
-- **Web:** frontend and UI development, building and deploying web apps, Supabase exposure
-- **Embedded:** ESP32 / ESP32-S3, Wokwi, I2C, SPI, sensor and TFT display integration (MPU6050, BMP180 / BME280, MAX30102, FT6206)
-- **Scientific computing:** mathematical modelling and visualization in Python
+| Area | Experience |
+|---|---|
+| **Programming** | Python for scripting and automation, with a growing foundation in C++ |
+| **Problem Solving** | Data structures and algorithms, practised through LeetCode |
+| **Web Development** | Building and deploying responsive web applications, with exposure to Supabase |
+| **Scientific Computing** | Mathematical modelling and interactive visualization in Python |
+| **Developer Workflow** | Version control and project management with Git and GitHub |
 
-### ⚡ Fun Facts
 
-- 🎮 Into gaming
-- 🌱 Exploring: AI/ML, Deep Learning, React, React Native, Docker, cybersecurity and open source
-- 💬 Ask me about: Python, ESP32 simulations or visualizing quantum wavefunctions
+### 🌱 Currently Exploring
 
-### 📌 Pinned
+Artificial Intelligence and Machine Learning · Deep Learning · React and React Native · Docker · Cybersecurity · Open-source development · Advanced DSA
 
-<p align="center">
-  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./caregrid.svg" width="260" alt="CareGrid" /></a>
-  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./qho.svg" width="260" alt="quantum-oscillator" /></a>
-  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./thermoguard.svg" width="260" alt="ThermoGuard" /></a>
-</p>
+### 🤝 Let's Connect
+
+I am open to internship opportunities, open-source collaboration and conversations about software and AI. The best way to reach me is by [email](mailto:choudharynaman.9024@gmail.com) or [LinkedIn](https://www.linkedin.com/in/naman-choudhary-03b64b211/).
