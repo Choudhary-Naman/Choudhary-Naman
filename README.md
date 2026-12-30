@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.svg" width="100%" alt="Hey there! I'm Naman Choudhary, CS student at VIT Chennai" /></p>
+<p align="center"><img src="./header.svg" width="100%" alt="Hey there! I'm Naman Choudhary, CS student at VIT Chennai" /></p>
 
 ### 🎓 About Me
 
@@ -38,13 +38,6 @@
 - **Embedded:** ESP32 / ESP32-S3, Wokwi, I2C, SPI, sensor and TFT display integration (MPU6050, BMP180 / BME280, MAX30102, FT6206)
 - **Scientific computing:** mathematical modelling and visualization in Python
 
-### 📚 Current Coursework
-
-<!-- Replace with your real courses, or delete this section -->
-- `[COURSE CODE]`: `[Course name]`
-- `[COURSE CODE]`: `[Course name]`
-- `[COURSE CODE]`: `[Course name]`
-
 ### ⚡ Fun Facts
 
 - 🎮 Into gaming
@@ -54,15 +47,7 @@
 ### 📌 Pinned
 
 <p align="center">
-  <a href="https://github.com/Choudhary-Naman/REPLACE-CAREGRID-REPO"><img src="./assets/caregrid.svg" width="260" alt="CareGrid" /></a>
-  <a href="https://github.com/Choudhary-Naman/REPLACE-QHO-REPO"><img src="./assets/qho.svg" width="260" alt="quantum-oscillator" /></a>
-  <a href="https://github.com/Choudhary-Naman/REPLACE-THERMOGUARD-REPO"><img src="./assets/thermoguard.svg" width="260" alt="ThermoGuard" /></a>
-</p>
-
-### 🤝 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/REPLACE-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:REPLACE-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://leetcode.com/u/REPLACE-LEETCODE-ID/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode profile" /></a>
+  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./caregrid.svg" width="260" alt="CareGrid" /></a>
+  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./qho.svg" width="260" alt="quantum-oscillator" /></a>
+  <a href="https://github.com/Choudhary-Naman?tab=repositories"><img src="./thermoguard.svg" width="260" alt="ThermoGuard" /></a>
 </p>
