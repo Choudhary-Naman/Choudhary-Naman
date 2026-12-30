@@ -1,6 +1,4 @@
-## 👋 Hey there! I'm Naman Choudhary
-
-First-year Computer Science student at VIT Chennai, learning to build practical software one project at a time.
+<p align="center"><img src="./assets/header.svg" width="100%" alt="Hey there! I'm Naman Choudhary, CS student at VIT Chennai" /></p>
 
 ### 🎓 About Me
 
@@ -53,41 +51,13 @@ First-year Computer Science student at VIT Chennai, learning to build practical 
 - 🌱 Exploring: AI/ML, Deep Learning, React, React Native, Docker, cybersecurity and open source
 - 💬 Ask me about: Python, ESP32 simulations or visualizing quantum wavefunctions
 
-### 📌 Featured Projects
+### 📌 Pinned
 
-<!-- Replace every REPLACE-... link and [status] before publishing -->
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b>📘 <a href="https://github.com/Choudhary-Naman/REPLACE-CAREGRID-REPO">CareGrid</a></b><br />
-      <sub>Healthcare / ICU bed management web application.</sub><br /><br />
-      <sub><code>[tech stack]</code> · <code>[status]</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>📘 <a href="https://github.com/Choudhary-Naman/REPLACE-QHO-REPO">Quantum Harmonic Oscillator Visualizer</a></b><br />
-      <sub>Visualizes quantum energy levels, wavefunctions and probability densities using Hermite polynomials.</sub><br /><br />
-      <sub>🔵 Python · <code>[status]</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>📘 <a href="https://github.com/Choudhary-Naman/REPLACE-FAN-SITE-REPO">OSPC / Creator Fan Website</a></b><br />
-      <sub>Web development project involving deployment and Supabase exposure.</sub><br /><br />
-      <sub><code>[tech stack]</code> · <code>[status]</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <b>📘 <a href="https://github.com/Choudhary-Naman/REPLACE-THERMOGUARD-REPO">ThermoGuard</a></b><br />
-      <sub>Wearable IoT monitoring prototype with ESP32 and multiple sensors.</sub><br /><br />
-      <sub>🔴 ESP32 · <code>Prototype</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b>📘 <a href="https://github.com/Choudhary-Naman/REPLACE-GRANITE-REPO">Choudhary Granite Traders</a></b><br />
-      <sub>Website for a real-world granite and tile business.</sub><br /><br />
-      <sub><code>[tech stack]</code> · <code>[status]</code></sub>
-    </td>
-    <td width="33%"></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Choudhary-Naman/REPLACE-CAREGRID-REPO"><img src="./assets/caregrid.svg" width="260" alt="CareGrid" /></a>
+  <a href="https://github.com/Choudhary-Naman/REPLACE-QHO-REPO"><img src="./assets/qho.svg" width="260" alt="quantum-oscillator" /></a>
+  <a href="https://github.com/Choudhary-Naman/REPLACE-THERMOGUARD-REPO"><img src="./assets/thermoguard.svg" width="260" alt="ThermoGuard" /></a>
+</p>
 
 ### 🤝 Connect With Me
 
